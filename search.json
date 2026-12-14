@@ -11,14 +11,14 @@
     "href": "live-surveys/index.html#open-now",
     "title": "Live Surveys",
     "section": "Open now",
-    "text": "Open now\n\n  AIC-RSAM Pilot Study\n  \n    \n          Open now\n        \n    A pre-registered acceptance test of an AI-assisted conversational room-service booking system in Maldivian resorts. Participants complete a simulated booking prototype, then answer a post-use questionnaire covering six reflective constructs: Perceived AI Assistance, Perceived Order Assurance, Perceived Ease of Use, Perceived Usefulness, Perceived Risk and Behavioural Intention to Use.\n  \n  \n    Model: AIC-RSAM (PLS-SEM, 9 paths)\n    Tool: surveyframe 0.4.2\n    Conference: ICSRI 2026, Villa College\n  \n  \n    Eligibility: Maldivian nationals or residents, aged 18 or above, who have stayed in a Maldivian resort within the past 12 months for at least 2 nights.\n    Take the survey"
+    "text": "Open now\n\n  AIC-RSAM Pilot Study\n  \n    \n          Open now\n        \n    A pre-registered acceptance test of an AI-assisted conversational room-service booking system in Maldivian resorts. Participants complete a simulated booking prototype, then answer a post-use questionnaire covering six reflective constructs: Perceived AI Assistance, Perceived Order Assurance, Perceived Ease of Use, Perceived Usefulness, Perceived Risk and Behavioural Intention to Use.\n  \n  \n    Model: AIC-RSAM (PLS-SEM, 9 paths)\n    Tool: surveyframe 0.4.3\n    Conference: ICSRI 2026, Villa College\n  \n  \n    Eligibility: Adults aged 18 or above who have stayed at a Maldivian resort for at least 1 night in the past 2 years. Open to Maldivian nationals, expatriate residents and international visitors.\n    Take the survey"
   },
   {
     "objectID": "live-surveys/index.html#about-these-surveys",
     "href": "live-surveys/index.html#about-these-surveys",
     "title": "Live Surveys",
     "section": "About these surveys",
-    "text": "About these surveys\nAll instruments on this page are built with the surveyframe R package and exported as single self-contained HTML files. Each file runs entirely in the browser with no server dependency. Responses are collected via a Google Apps Script endpoint and a local CSV download fires on every submission as a backup. The instrument definition, hypotheses and analysis plan are locked before data collection begins."
+    "text": "About these surveys\nAll instruments on this page are built with the surveyframe R package and exported as single self-contained HTML files. Each file runs entirely in the browser with no server dependency. Responses are collected via a Google Apps Script endpoint, and the closing screen offers a CSV copy of the answers as a backup. The instrument definition, hypotheses and analysis plan are locked before data collection begins."
   },
   {
     "objectID": "tools.html",
